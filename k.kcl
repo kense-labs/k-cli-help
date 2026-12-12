@@ -1,0 +1,10 @@
+package {
+    name = "cli_help"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "cli_help.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
