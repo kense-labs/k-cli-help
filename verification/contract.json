@@ -1,0 +1,8 @@
+{
+  "scope": "从命令名、选项和描述渲染稳定的帮助文本。按字节对齐，拒绝重复项与控制字符。",
+  "domain": "0 到 31 字节的渲染预算与两种命令名。",
+  "mutant": [
+    "    if b.len > limit { return false; } out.append(b); return true;",
+    "    if b.len >= limit { return false; } out.append(b); return true;"
+  ]
+}
