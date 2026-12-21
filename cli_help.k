@@ -2,8 +2,8 @@ namespace cli_help;
 
 import std;
 
-fn printable(s: const u8[:]) -> bool { for c in s { if c < 32 || c == 127 { return false; } } return true; }
-fn render_help(name: const u8[:], flags: const u8[:][:], docs: const u8[:][:], limit: i64, out: u8[>..]&) -> bool {
+inline fn printable(s: const u8[:]) -> bool { for c in s { if c < 32 || c == 127 { return false; } } return true; }
+inline fn render_help(name: const u8[:], flags: const u8[:][:], docs: const u8[:][:], limit: i64, out: u8[>..]&) -> bool {
     if name.len == 0 || !printable(name) || flags.len != docs.len { return false; }
     var width = 0; for i in flags.len { let f = flags[i];
         if f.len < 2 || f[0] != '-' || contains(f, 32) || !printable(f) || !printable(docs[i]) { return false; }
